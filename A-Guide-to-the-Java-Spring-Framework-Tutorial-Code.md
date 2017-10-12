@@ -346,8 +346,6 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 
 * [Creating a JSON Server](https://github.com/caveofprogramming/spring-framework-course/tree/master/creating-a-json-server)
 
-* 
-
 * [Updating Dynamically with jQuery](https://github.com/caveofprogramming/spring-framework-course/tree/master/updating-dynamically-with-jquery)
 
 * [Generating Pages with Javascript](https://github.com/caveofprogramming/spring-framework-course/tree/master/generating-pages-with-javascript)
