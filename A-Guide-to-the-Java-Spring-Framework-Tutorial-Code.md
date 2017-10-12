@@ -25,3 +25,5 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 * [The P Namespace](https://github.com/caveofprogramming/spring-framework-course/tree/master/the-p-namespace)
 
 * [Setting List Properties](https://github.com/caveofprogramming/spring-framework-course/tree/master/setting-list-properties)
+
+* [Lists of Beans](https://github.com/caveofprogramming/spring-framework-course/tree/master/lists-of-beans)
