@@ -45,3 +45,7 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 * [Default Autowiring](https://github.com/caveofprogramming/spring-framework-course/tree/master/default-autowiring)
 
 * [Removing Autowire Ambiguities](https://github.com/caveofprogramming/spring-framework-course/tree/master/removing-autowire-ambiguities)
+
+### Wiring with Annotations
+
+* [Adding Support for Annotation-Based Wiring](https://github.com/caveofprogramming/spring-framework-course/tree/master/adding-support-for-annotation-based-wiring)
