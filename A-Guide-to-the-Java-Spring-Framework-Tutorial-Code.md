@@ -191,3 +191,25 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 * [Combining Pointcuts](https://github.com/caveofprogramming/spring-framework-course/tree/master/combining-pointcuts)
 
 * [Introductions: Adding Functionality Using Aspects](https://github.com/caveofprogramming/spring-framework-course/tree/master/introductions-adding-functionality-using-aspects)
+
+### Spring Security and Managing Users
+
+* [Servlets Filters: A Review](https://github.com/caveofprogramming/spring-framework-course/tree/master/servlets-filters-a-review)
+
+* [Adding a Spring Security Filter](https://github.com/caveofprogramming/spring-framework-course/tree/master/adding-a-spring-security-filter)
+
+* [Adding a Spring Login Form](https://github.com/caveofprogramming/spring-framework-course/tree/master/adding-a-spring-login-form)
+
+* [Serving Static Resources: Access Rules](https://github.com/caveofprogramming/spring-framework-course/tree/master/serving-static-resources-access-rules)
+
+* [Customising the Login Form](https://github.com/caveofprogramming/spring-framework-course/tree/master/customising-the-login-form)
+
+* [Displaying Login Errors](https://github.com/caveofprogramming/spring-framework-course/tree/master/displaying-login-errors)
+
+* [Authorising Users from a Database](https://github.com/caveofprogramming/spring-framework-course/tree/master/authorising-users-from-a-database)
+
+* [Adding a “Create Account” Form](https://github.com/caveofprogramming/spring-framework-course/tree/master/adding-a-create-account-form)
+
+* [Making the “Create Account” Form Work](https://github.com/caveofprogramming/spring-framework-course/tree/master/making-the-create-account-form-work)
+
+* [Adding Validation to the User Form](https://github.com/caveofprogramming/spring-framework-course/tree/master/adding-validation-to-the-user-form)
