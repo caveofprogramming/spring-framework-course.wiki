@@ -17,3 +17,5 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 * [Dependency Injection](https://github.com/caveofprogramming/spring-framework-course/tree/master/dependency-injection)
 
 * [Bean Scope](https://github.com/caveofprogramming/spring-framework-course/tree/master/bean-scope)
+
+* [Init and Destroy Methods](https://github.com/caveofprogramming/spring-framework-course/tree/master/init-and-destroy-methods)
