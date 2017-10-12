@@ -27,3 +27,5 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 * [Setting List Properties](https://github.com/caveofprogramming/spring-framework-course/tree/master/setting-list-properties)
 
 * [Lists of Beans](https://github.com/caveofprogramming/spring-framework-course/tree/master/lists-of-beans)
+
+* [Inner Beans](https://github.com/caveofprogramming/spring-framework-course/tree/master/inner-beans)
