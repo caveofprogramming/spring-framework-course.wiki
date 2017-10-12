@@ -4,6 +4,6 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 
 ### Getting Started
 
-* [spring-hello-world](https://github.com/caveofprogramming/spring-framework-course/tree/master/spring-hello-world)
+* [Spring Hello World](https://github.com/caveofprogramming/spring-framework-course/tree/master/spring-hello-world)
 
 * sfds
