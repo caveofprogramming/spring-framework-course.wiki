@@ -78,22 +78,28 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 
 * Creating a Database with MySQL
 
-* 
+* [Using Property Files](https://github.com/caveofprogramming/spring-framework-course/tree/master/using-property-files)
 
-* 
+* [Implementing the DAO Pattern](https://github.com/caveofprogramming/spring-framework-course/tree/master/implementing-the-dao-pattern)
 
-* 
+* [Downloading a Connector Jar](https://github.com/caveofprogramming/spring-framework-course/tree/master/downloading-a-connector-jar)
 
-* 
+* [Configuring Connection Pooling with Apache DBCP](https://github.com/caveofprogramming/spring-framework-course/tree/master/configuring-connection-pooling-with-apache-dbcp)
 
-* 
+* [JDBC Templates](https://github.com/caveofprogramming/spring-framework-course/tree/master/jdbc-templates)
 
-* 
+* [Querying the Database](https://github.com/caveofprogramming/spring-framework-course/tree/master/querying-the-database)
 
-* 
+* [Database Exceptions](https://github.com/caveofprogramming/spring-framework-course/tree/master/database-exceptions)
 
-* 
+* [Named Parameters](https://github.com/caveofprogramming/spring-framework-course/tree/master/named-parameters)
 
-* 
+* [Update Statements](https://github.com/caveofprogramming/spring-framework-course/tree/master/update-statements)
 
-* 
+* [Getting Placeholder Values from Beans](https://github.com/caveofprogramming/spring-framework-course/tree/master/getting-placeholder-values-from-beans)
+
+* [Adding an Update Method to the DAO](https://github.com/caveofprogramming/spring-framework-course/tree/master/adding-an-update-method-to-the-dao)
+
+* [Batch Updates: Prepared Statements](https://github.com/caveofprogramming/spring-framework-course/tree/master/batch-updates-prepared-statements)
+
+* [Transactions](https://github.com/caveofprogramming/spring-framework-course/tree/master/transactions)
