@@ -300,7 +300,7 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 
 * [Validation Groups and Password Encryption](https://github.com/caveofprogramming/spring-framework-course/tree/master/validation-groups-and-password-encryption)
 
-* [https://github.com/caveofprogramming/spring-framework-course/tree/master/validation-groups-and-password-encryption](https://github.com/caveofprogramming/spring-framework-course/tree/master/translating-hibernate-exceptions-to-spring-exceptions)
+* [Translating Hibernate Exceptions to Spring Exceptions](https://github.com/caveofprogramming/spring-framework-course/tree/master/translating-hibernate-exceptions-to-spring-exceptions)
 
 * [Queries with Criteria](https://github.com/caveofprogramming/spring-framework-course/tree/master/queries-with-criteria)
 
