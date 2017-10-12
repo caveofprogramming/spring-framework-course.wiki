@@ -31,3 +31,5 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 * [Inner Beans](https://github.com/caveofprogramming/spring-framework-course/tree/master/inner-beans)
 
 * [Property Maps](https://github.com/caveofprogramming/spring-framework-course/tree/master/property-maps)
+
+* [Arbitrary Maps as Bean Properties](https://github.com/caveofprogramming/spring-framework-course/tree/master/arbitrary-maps-as-bean-properties)
