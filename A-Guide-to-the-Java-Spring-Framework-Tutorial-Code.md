@@ -6,4 +6,4 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 
 * [Spring Hello World](https://github.com/caveofprogramming/spring-framework-course/tree/master/spring-hello-world)
 
-* sfds
+* [Class Path Contexts](https://github.com/caveofprogramming/spring-framework-course/tree/master/class-path-contexts)
