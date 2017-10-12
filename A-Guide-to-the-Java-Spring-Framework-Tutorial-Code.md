@@ -49,3 +49,5 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 ### Wiring with Annotations
 
 * [Adding Support for Annotation-Based Wiring](https://github.com/caveofprogramming/spring-framework-course/tree/master/adding-support-for-annotation-based-wiring)
+
+* [The "Autowired" Annotation](https://github.com/caveofprogramming/spring-framework-course/tree/master/the-autowired-annotation)
