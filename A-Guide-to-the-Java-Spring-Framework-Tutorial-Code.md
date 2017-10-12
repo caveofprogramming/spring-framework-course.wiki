@@ -251,3 +251,19 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 * [Formatting the Offers Application](https://github.com/caveofprogramming/spring-framework-course/tree/master/formatting-the-offers-application)
 
 * [Creating Tiles from JSP Files](https://github.com/caveofprogramming/spring-framework-course/tree/master/creating-tiles-from-jsp-files)
+
+### Logging and Testing
+
+* [Adding Log4J Logging](https://github.com/caveofprogramming/spring-framework-course/tree/master/adding-log4j-logging)
+
+* [Resolving Logging Conflicts](https://github.com/caveofprogramming/spring-framework-course/tree/master/resolving-logging-conflicts)
+
+* [Using Logging](https://github.com/caveofprogramming/spring-framework-course/tree/master/using-logging)
+
+* [Creating a MySQL Test Database](https://github.com/caveofprogramming/spring-framework-course/tree/master/creating-a-mysql-test-database)
+
+* [Using Spring Profiles](https://github.com/caveofprogramming/spring-framework-course/tree/master/using-spring-profiles)
+
+* [Creating JUnit Tests](https://github.com/caveofprogramming/spring-framework-course/tree/master/creating-junit-tests)
+
+* [Coding the JUnit DAO Tests](https://github.com/caveofprogramming/spring-framework-course/tree/master/coding-the-junit-dao-tests)
