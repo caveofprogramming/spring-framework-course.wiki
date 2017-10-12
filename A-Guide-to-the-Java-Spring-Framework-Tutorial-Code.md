@@ -239,3 +239,15 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 * [Adding “Remember Me” Functionality](https://github.com/caveofprogramming/spring-framework-course/tree/master/adding-remember-me-functionality)
 
 * [Encrypting Passwords](https://github.com/caveofprogramming/spring-framework-course/tree/master/encrypting-passwords)
+
+### Apache Tiles and Spring MVC
+
+* [Tiles Dependencies](https://github.com/caveofprogramming/spring-framework-course/tree/master/tiles-dependencies)
+
+* [“Hello World” Apache Tiles](https://github.com/caveofprogramming/spring-framework-course/tree/master/hello-world-apache-tiles)
+
+* [Adding Headers and Footers](https://github.com/caveofprogramming/spring-framework-course/tree/master/adding-headers-and-footers)
+
+* [Formatting the Offers Application](https://github.com/caveofprogramming/spring-framework-course/tree/master/formatting-the-offers-application)
+
+* [Creating Tiles from JSP Files](https://github.com/caveofprogramming/spring-framework-course/tree/master/creating-tiles-from-jsp-files)
