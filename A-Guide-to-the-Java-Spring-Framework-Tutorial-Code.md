@@ -29,3 +29,5 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 * [Lists of Beans](https://github.com/caveofprogramming/spring-framework-course/tree/master/lists-of-beans)
 
 * [Inner Beans](https://github.com/caveofprogramming/spring-framework-course/tree/master/inner-beans)
+
+* [Property Maps](https://github.com/caveofprogramming/spring-framework-course/tree/master/property-maps)
