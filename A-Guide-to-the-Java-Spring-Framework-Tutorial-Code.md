@@ -1,6 +1,6 @@
 This page contains links to all the source code in the [Spring Framework Tutorial](http://courses.caveofprogramming.com/p/the-java-spring-tutorial), in tutorial order.
 
-[Under construction]
+* Final course project upgraded for Spring 4.3 and Hibernate 5.2 can be [found here](https://github.com/caveofprogramming/spring-framework-course/tree/master/spring-tutorial-final-upgraded).
 
 ### Getting Started
 
