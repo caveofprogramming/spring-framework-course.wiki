@@ -175,3 +175,19 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 * [Proxies, Interfaces and Aspects](https://github.com/caveofprogramming/spring-framework-course/tree/master/proxies-interfaces-and-aspects)
 
 * [The “Within” Pointcut Designator](https://github.com/caveofprogramming/spring-framework-course/tree/master/the-within-pointcut-designator)
+
+* [“This”, “Target” and Matching Subpackages](https://github.com/caveofprogramming/spring-framework-course/tree/master/this-target-and-matching-subpackages)
+
+* [Annotation-Specific PCDs](https://github.com/caveofprogramming/spring-framework-course/tree/master/annotation-specific-pcds)
+
+* [The “Bean” PCD](https://github.com/caveofprogramming/spring-framework-course/tree/master/the-bean-pcd)
+
+* [The “Args” PCD](https://github.com/caveofprogramming/spring-framework-course/tree/master/the-args-pcd)
+
+* [Getting Target Method Arguments](https://github.com/caveofprogramming/spring-framework-course/tree/master/getting-target-method-arguments)
+
+* [Getting Arguments Using “Args”](https://github.com/caveofprogramming/spring-framework-course/tree/master/getting-arguments-using-args)
+
+* [Combining Pointcuts](https://github.com/caveofprogramming/spring-framework-course/tree/master/combining-pointcuts)
+
+* [Introductions: Adding Functionality Using Aspects](https://github.com/caveofprogramming/spring-framework-course/tree/master/introductions-adding-functionality-using-aspects)
