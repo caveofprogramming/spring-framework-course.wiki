@@ -53,3 +53,15 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 * [The "Autowired" Annotation](https://github.com/caveofprogramming/spring-framework-course/tree/master/the-autowired-annotation)
 
 * [Optional Beans](https://github.com/caveofprogramming/spring-framework-course/tree/master/optional-beans)
+
+* [Using Qualifiers](https://github.com/caveofprogramming/spring-framework-course/tree/master/using-qualifiers)
+
+* [The Resource Annotation (JSR-250)](https://github.com/caveofprogramming/spring-framework-course/tree/master/the-resource-annotation-jsr-250)
+
+* [Annotation-Based Init and Destroy Methods](https://github.com/caveofprogramming/spring-framework-course/tree/master/annotation-based-init-and-destroy-methods)
+
+* [The Inject annotation (JSR-330)](https://github.com/caveofprogramming/spring-framework-course/tree/master/the-inject-annotation)
+
+* [Automatic Bean Discovery](https://github.com/caveofprogramming/spring-framework-course/tree/master/automatic-bean-discovery)
+
+* [Setting Property Values via Annotations](https://github.com/caveofprogramming/spring-framework-course/tree/master/setting-property-values-via-annotations)
