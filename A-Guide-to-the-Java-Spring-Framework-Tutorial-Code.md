@@ -2,7 +2,7 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 
 [Under construction]
 
-# Getting Started
+### Getting Started
 
 [spring-hello-world](https://github.com/caveofprogramming/spring-framework-course/tree/master/spring-hello-world)
 
