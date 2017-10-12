@@ -65,3 +65,11 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 * [Automatic Bean Discovery](https://github.com/caveofprogramming/spring-framework-course/tree/master/automatic-bean-discovery)
 
 * [Setting Property Values via Annotations](https://github.com/caveofprogramming/spring-framework-course/tree/master/setting-property-values-via-annotations)
+
+### Spring Expression Language (SPEL)
+
+* [Introducing SPEL](https://github.com/caveofprogramming/spring-framework-course/tree/master/introducing-spel)
+
+* [Using SPEL with Annotations](https://github.com/caveofprogramming/spring-framework-course/tree/master/using-spel-with-annotations)
+
+* [Some useful SPEL Operators](https://github.com/caveofprogramming/spring-framework-course/tree/master/some-useful-spel-operators)
