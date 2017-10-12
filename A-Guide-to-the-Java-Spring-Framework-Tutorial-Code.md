@@ -267,3 +267,25 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 * [Creating JUnit Tests](https://github.com/caveofprogramming/spring-framework-course/tree/master/creating-junit-tests)
 
 * [Coding the JUnit DAO Tests](https://github.com/caveofprogramming/spring-framework-course/tree/master/coding-the-junit-dao-tests)
+
+### Improving the Application
+
+* [Normalizing the Database](https://github.com/caveofprogramming/spring-framework-course/tree/master/normalizing-the-database)
+
+* [Querying Tables with Foreign Keys and Refactoring the DAO Layer](https://github.com/caveofprogramming/spring-framework-course/tree/master/querying-tables-with-foreign-keys-and-refactoring-the-dao-layer)
+
+* [Refactoring the Web Layer](https://github.com/caveofprogramming/spring-framework-course/tree/master/refactoring-the-web-layer)
+
+* [Getting the Username of the Logged-In User](https://github.com/caveofprogramming/spring-framework-course/tree/master/getting-the-username-of-the-logged-in-user)
+
+* [Deleting from Tables with Foreign Keys and a Little Bugfix](https://github.com/caveofprogramming/spring-framework-course/tree/master/deleting-from-tables-with-foreign-keys-and-a-little-bugfix)
+
+* [Custom RowMappers](https://github.com/caveofprogramming/spring-framework-course/tree/master/custom-row-mappers)
+
+* [Conditional Database-Dependent Text in JSPs](https://github.com/caveofprogramming/spring-framework-course/tree/master/conditional-database-dependent-text-in-jsps)
+
+* [Editing Database Objects with Forms](https://github.com/caveofprogramming/spring-framework-course/tree/master/editing-database-objects-with-forms)
+
+* [Multiple Form Submits and Optional Parameters](https://github.com/caveofprogramming/spring-framework-course/tree/master/multiple-form-submits-and-optional-parameters)
+
+* [Adding a Confirm Dialog with JQuery](https://github.com/caveofprogramming/spring-framework-course/tree/master/adding-a-confirm-dialog-with-jquery)
