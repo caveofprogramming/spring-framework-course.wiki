@@ -41,3 +41,5 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 * [Autowiring by Name](https://github.com/caveofprogramming/spring-framework-course/tree/master/autowiring-by-name)
 
 * [Autowiring by Constructor](https://github.com/caveofprogramming/spring-framework-course/tree/master/autowiring-by-constructor)
+
+* [Default Autowiring](https://github.com/caveofprogramming/spring-framework-course/tree/master/default-autowiring)
