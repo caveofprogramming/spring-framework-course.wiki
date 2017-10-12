@@ -13,3 +13,5 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 * [Constructor Arguments](https://github.com/caveofprogramming/spring-framework-course/tree/master/constructor-arguments)
 
 * [Setting Bean Properties](https://github.com/caveofprogramming/spring-framework-course/tree/master/setting-bean-properties)
+
+* [Dependency Injection](https://github.com/caveofprogramming/spring-framework-course/tree/master/dependency-injection)
