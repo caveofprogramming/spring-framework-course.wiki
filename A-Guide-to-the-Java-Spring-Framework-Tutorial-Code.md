@@ -23,3 +23,5 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 * [Factory Beans and Methods](https://github.com/caveofprogramming/spring-framework-course/tree/master/factory-beans-and-methods)
 
 * [The P Namespace](https://github.com/caveofprogramming/spring-framework-course/tree/master/the-p-namespace)
+
+* [Setting List Properties](https://github.com/caveofprogramming/spring-framework-course/tree/master/setting-list-properties)
