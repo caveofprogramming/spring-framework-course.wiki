@@ -37,3 +37,5 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 ### Autowiring
 
 * [Autowiring by Type](https://github.com/caveofprogramming/spring-framework-course/tree/master/autowiring-by-type)
+
+* [Autowiring by Name](https://github.com/caveofprogramming/spring-framework-course/tree/master/autowiring-by-name)
