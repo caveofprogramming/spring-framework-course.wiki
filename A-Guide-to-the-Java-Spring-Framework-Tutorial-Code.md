@@ -289,3 +289,32 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 * [Multiple Form Submits and Optional Parameters](https://github.com/caveofprogramming/spring-framework-course/tree/master/multiple-form-submits-and-optional-parameters)
 
 * [Adding a Confirm Dialog with JQuery](https://github.com/caveofprogramming/spring-framework-course/tree/master/adding-a-confirm-dialog-with-jquery)
+
+### Hibernate
+
+* [Introducing Hibernate](https://github.com/caveofprogramming/spring-framework-course/tree/master/introducing-hibernate)
+
+* [A Simple Hibernate Query](https://github.com/caveofprogramming/spring-framework-course/tree/master/a-simple-hibernate-query)
+
+* [Saving Objects](https://github.com/caveofprogramming/spring-framework-course/tree/master/saving-objects)
+
+* [Validation Groups and Password Encryption](https://github.com/caveofprogramming/spring-framework-course/tree/master/validation-groups-and-password-encryption)
+
+* [https://github.com/caveofprogramming/spring-framework-course/tree/master/validation-groups-and-password-encryption](https://github.com/caveofprogramming/spring-framework-course/tree/master/translating-hibernate-exceptions-to-spring-exceptions)
+
+* [Queries with Criteria](https://github.com/caveofprogramming/spring-framework-course/tree/master/queries-with-criteria)
+
+* [Mapping Many-to-One Relationships](https://github.com/caveofprogramming/spring-framework-course/tree/master/mapping-many-to-one-relationships)
+
+* [Restrictions on Joined Tables](https://github.com/caveofprogramming/spring-framework-course/tree/master/restrictions-on-joined-tables)
+
+* [Multiple Criteria](https://github.com/caveofprogramming/spring-framework-course/tree/master/multiple-criteria)
+
+* [Updating Objects](https://github.com/caveofprogramming/spring-framework-course/tree/master/updating-objects)
+
+* [Deleting Objects](https://github.com/caveofprogramming/spring-framework-course/tree/master/deleting-objects)
+
+* [Completing the Offers DAO](https://github.com/caveofprogramming/spring-framework-course/tree/master/completing-the-offers-dao)
+
+### Spring Webflow
+
