@@ -356,7 +356,7 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 
 * [Stopping and Starting the Timer](https://github.com/caveofprogramming/spring-framework-course/tree/master/stopping-and-starting-the-timer)
 
-* [Getting the Text from the Right TextArea](Getting the Text from the Right TextArea)
+* [Getting the Text from the Right TextArea](https://github.com/caveofprogramming/spring-framework-course/tree/master/getting-the-text-from-the-right-textarea)
 
 * [Posting Back JSON Data](https://github.com/caveofprogramming/spring-framework-course/tree/master/posting-back-json-data)
 
