@@ -19,3 +19,5 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 * [Bean Scope](https://github.com/caveofprogramming/spring-framework-course/tree/master/bean-scope)
 
 * [Init and Destroy Methods](https://github.com/caveofprogramming/spring-framework-course/tree/master/init-and-destroy-methods)
+
+* [Factory Beans and Methods](https://github.com/caveofprogramming/spring-framework-course/tree/master/factory-beans-and-methods)
