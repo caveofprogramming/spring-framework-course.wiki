@@ -76,7 +76,7 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 
 ### Working with Databases
 
-* Creating a Database with MySQL
+* Creating a Database with MySQL: [MySQL Workbench Model File](https://github.com/caveofprogramming/spring-framework-course/blob/master/creating-a-database-with-mysql.mwb), [MySQL .sql file](https://github.com/caveofprogramming/spring-framework-course/blob/master/creating-a-database-with-mysql-sql)
 
 * [Using Property Files](https://github.com/caveofprogramming/spring-framework-course/tree/master/using-property-files)
 
