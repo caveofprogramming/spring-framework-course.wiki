@@ -213,3 +213,29 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 * [Making the “Create Account” Form Work](https://github.com/caveofprogramming/spring-framework-course/tree/master/making-the-create-account-form-work)
 
 * [Adding Validation to the User Form](https://github.com/caveofprogramming/spring-framework-course/tree/master/adding-validation-to-the-user-form)
+
+* [Dealing with Duplicate Usernames](https://github.com/caveofprogramming/spring-framework-course/tree/master/dealing-with-duplicate-usernames)
+
+* [Storing Validation Messages in a Property File](https://github.com/caveofprogramming/spring-framework-course/tree/master/storing-validation-messages-in-a-property-file)
+
+* [Using JQuery to verify the password](https://github.com/caveofprogramming/spring-framework-course/tree/master/using-jquery-to-verify-the-password)
+
+* [Using Property File Values in JSPs](https://github.com/caveofprogramming/spring-framework-course/tree/master/using-property-file-values-in-jsps)
+
+* [Adding a Logout Link](https://github.com/caveofprogramming/spring-framework-course/tree/master/adding-a-logout-link)
+
+* [Working With Roles](https://github.com/caveofprogramming/spring-framework-course/tree/master/working-with-roles)
+
+* [Outputting Text Based on Authentication Status](https://github.com/caveofprogramming/spring-framework-course/tree/master/outputting-text-based-on-authentication-status)
+
+* [Row Mapping with BeanPropertyRowMapper](https://github.com/caveofprogramming/spring-framework-course/tree/master/row-mapping-with-beanpropertyrowmapper)
+
+* [Using Custom Authentication Queries: Case Sensitive Usernames](https://github.com/caveofprogramming/spring-framework-course/tree/master/using-custom-authentication-queries-case-sensitive-usernames)
+
+* [Method-Level Access Control](https://github.com/caveofprogramming/spring-framework-course/tree/master/method-level-access-control)
+
+* [Catching Secure Annotation Violations](https://github.com/caveofprogramming/spring-framework-course/tree/master/catching-secure-annotation-violations)
+
+* [Adding “Remember Me” Functionality](https://github.com/caveofprogramming/spring-framework-course/tree/master/adding-remember-me-functionality)
+
+* [Encrypting Passwords](https://github.com/caveofprogramming/spring-framework-course/tree/master/encrypting-passwords)
