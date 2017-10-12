@@ -33,3 +33,7 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 * [Property Maps](https://github.com/caveofprogramming/spring-framework-course/tree/master/property-maps)
 
 * [Arbitrary Maps as Bean Properties](https://github.com/caveofprogramming/spring-framework-course/tree/master/arbitrary-maps-as-bean-properties)
+
+### Autowiring
+
+* [Autowiring by Type](https://github.com/caveofprogramming/spring-framework-course/tree/master/autowiring-by-type)
