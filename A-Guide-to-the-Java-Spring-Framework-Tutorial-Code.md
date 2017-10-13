@@ -2,6 +2,10 @@ This page contains links to all the source code in the [Spring Framework Tutoria
 
 * Final course project upgraded for Spring 4.3 and Hibernate 5.2 can be [found here](https://github.com/caveofprogramming/spring-framework-course/tree/master/spring-tutorial-final-upgraded).
 
+* [Config for Tomcat 7](https://github.com/caveofprogramming/spring-framework-course/blob/master/tomcat7-example-jndi-config.txt)
+
+## Course Curriculum
+
 ### Getting Started
 
 * [Spring Hello World](https://github.com/caveofprogramming/spring-framework-course/tree/master/spring-hello-world)
